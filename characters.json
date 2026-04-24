@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "name": "Гарри Поттер",
+    "actor": "Дэниел Рэдклифф",
+    "gender": "Мужчина",
+    "house": "Гриффиндор",
+    "wand": "Остролист, перо феникса, 11 дюймов",
+    "alive": true,
+    "img": "http://localhost:3000/harry.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Гермиона Грейнджер",
+    "actor": "Эмма Уотсон",
+    "gender": "Женщина",
+    "house": "Гриффиндор",
+    "wand": "Виноградная лоза, сердечная жила дракона, 10¾ дюймов",
+    "alive": true,
+    "img": "http://localhost:3000/herm.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Рон Уизли",
+    "actor": "Руперт Гринт",
+    "gender": "Мужчина",
+    "house": "Гриффиндор",
+    "wand": "Ясень, волос единорога, 14 дюймов (сломанная), затем — бузинная",
+    "alive": true,
+    "img": "http://localhost:3000/ron.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Драко Малфой",
+    "actor": "Том Фелтон",
+    "gender": "Мужчина",
+    "house": "Слизерин",
+    "wand": "Чёрное дерево, волос единорога, 10 дюймов",
+    "alive": true,
+    "img": "http://localhost:3000/draco.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Северус Снейп",
+    "actor": "Алан Рикман",
+    "gender": "Мужчина",
+    "house": "Слизерин",
+    "wand": "",
+    "alive": false,
+    "img": "http://localhost:3000/severus.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Полумна Лавгуд",
+    "actor": "Эванна Линч",
+    "gender": "Женщина",
+    "house": "Когтевран",
+    "wand": "",
+    "alive": true,
+    "img": "http://localhost:3000/polumna.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Чжоу Чанг",
+    "actor": "Кэти Льюнг",
+    "gender": "Женщина",
+    "house": "Когтевран",
+    "wand": "",
+    "alive": true,
+    "img": "http://localhost:3000/jang.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Седрик Диггори",
+    "actor": "Роберт Паттинсон",
+    "gender": "Мужчина",
+    "house": "Пуффендуй",
+    "wand": "Ясень, волос единорога, 12¼ дюймов",
+    "alive": false,
+    "img": "http://localhost:3000/sedrik.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Эрни Макмиллан",
+    "actor": "Луис Дойл",
+    "gender": "Мужчина",
+    "house": "Пуффендуй",
+    "wand": "",
+    "alive": true,
+    "img": "http://localhost:3000/erni.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Джинни Уизли",
+    "actor": "Бонни Райт",
+    "gender": "Женщина",
+    "house": "Гриффиндор",
+    "wand": "Тисовое дерево, сердцевина неизвестна, 11 дюймов",
+    "alive": true,
+    "img": "http://localhost:3000/jinni.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Альбус Дамблдор",
+    "actor": "Ричард Харрис (1–2 фильмы), Майкл Гэмбон (3–8 фильмы)",
+    "gender": "Мужчина",
+    "house": "Гриффиндор",
+    "wand": "Бузинная палочка",
+    "alive": false,
+    "img": "http://localhost:3000/albus.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Минерва Макгонагалл",
+    "actor": "Мэгги Смит",
+    "gender": "Женщина",
+    "house": "Гриффиндор",
+    "wand": "",
+    "alive": true,
+    "img": "http://localhost:3000/minerva.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Рубеус Хагрид",
+    "actor": "Робби Колтрейн",
+    "gender": "Мужчина",
+    "house": "Гриффиндор",
+    "wand": "Дуб, 16 дюймов, очень гибкая",
+    "alive": true,
+    "img": "http://localhost:3000/rubeus.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Невилл Долгопупс",
+    "actor": "Мэттью Льюис",
+    "gender": "Мужчина",
+    "house": "Гриффиндор",
+    "wand": "Вишня, волос единорога, 13 дюймов",
+    "alive": true,
+    "img": "http://localhost:3000/nevil.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Фред Уизли",
+    "actor": "Джеймс Фелпс",
+    "gender": "Мужчина",
+    "house": "Гриффиндор",
+    "wand": "",
+    "alive": false,
+    "img": "http://localhost:3000/fred.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Джордж Уизли",
+    "actor": "Оливер Фелпс",
+    "gender": "Мужчина",
+    "house": "Гриффиндор",
+    "wand": "",
+    "alive": true,
+    "img": "http://localhost:3000/djorsh.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Люциус Малфой",
+    "actor": "Джейсон Айзекс",
+    "gender": "Мужчина",
+    "house": "Слизерин",
+    "wand": "Тис, сердцевина неизвестна, 18 дюймов",
+    "alive": true,
+    "img": "http://localhost:3000/lucius.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Беллатриса Лестрейндж",
+    "actor": "Хелена Бонэм Картер",
+    "gender": "Женщина",
+    "house": "Слизерин",
+    "wand": "Грецкий орех, сердечная жила дракона, 12¾ дюймов",
+    "alive": false,
+    "img": "http://localhost:3000/bellatrisa.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Долорес Амбридж",
+    "actor": "Имельда Стонтон",
+    "gender": "Женщина",
+    "house": "Слизерин",
+    "wand": "",
+    "alive": true,
+    "img": "http://localhost:3000/dolores.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Гораций Слизнорт",
+    "actor": "Джим Бродбент",
+    "gender": "Мужчина",
+    "house": "Слизерин",
+    "wand": "",
+    "alive": true,
+    "img": "http://localhost:3000/goraciy.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Сириус Блэк",
+    "actor": "Гэри Олдман",
+    "gender": "Мужчина",
+    "house": "Гриффиндор",
+    "wand": "",
+    "alive": false,
+    "img": "http://localhost:3000/black.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Римус Люпин",
+    "actor": "Дэвид Тьюлис",
+    "gender": "Мужчина",
+    "house": "Гриффиндор",
+    "wand": "Кипарис, волос единорога, 10¼ дюймов",
+    "alive": false,
+    "img": "http://localhost:3000/rimus.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Нимфадора Тонкс",
+    "actor": "Наталия Тена",
+    "gender": "Женщина",
+    "house": "Пуффендуй",
+    "wand": "",
+    "alive": false,
+    "img": "http://localhost:3000/nimfadora.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Аргус Филч",
+    "actor": "Дэвид Брэдли",
+    "gender": "Мужчина",
+    "house": "",
+    "wand": "",
+    "alive": true,
+    "img": "http://localhost:3000/argus.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Мадам Помфри",
+    "actor": "Джемма Джонс",
+    "gender": "Женщина",
+    "house": "",
+    "wand": "",
+    "alive": true,
+    "img": "http://localhost:3000/pofri.jpg"
+  }
+]
